@@ -5,28 +5,28 @@
     {
       "name": "warrant",
       "url": "https://github.com/humanitysystems/warrant.git",
-      "groups": [
+      "tags": [
         "flagship"
       ]
     },
     {
       "name": "memory",
       "url": "https://github.com/humanitysystems/memory.git",
-      "groups": [
+      "tags": [
         "memory"
       ]
     },
     {
       "name": "emet",
       "url": "https://github.com/humanitysystems/emet.git",
-      "groups": [
+      "tags": [
         "agents"
       ]
     },
     {
       "name": ".github",
       "url": "https://github.com/humanitysystems/.github.git",
-      "groups": [
+      "tags": [
         "org"
       ]
     }
